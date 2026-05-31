@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looksmax Game</title>
+    <link rel = "stylesheet" href="style.css"> 
+    <script src="scipt.js" defer></script>
+    <link rel="icon" href="assets/images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="lobby">
+        <div class="maxers-container reverse">
+            <img src="assets/images/ltn.png">
+            <img src="assets/images/chad.png">
+            <img src="assets/images/sub 3.png">
+        </div>
+        <div class="lobby-content">
+            <div class="title-container">
+                <h1>LooxMax Game</h1>
+                <h4>by Kidaevv</h4>
+            </div>
+            <div class="lobby-btn-container">
+                <button class="classic-btn" id = "startGameBtn">
+                    <img src="assets/images/featured.svg">
+                    Оценивать
+                </button>
+                <button class="classic-btn">
+                    <img src="assets/images/edit.svg">
+                    Редактировать
+                </button>
+            </div>
+        </div>
+        <div class="maxers-container">
+            <img src="assets/images/htn.png">
+            <img src="assets/images/sub 5.png">
+            <img src="assets/images/true adam.png">
+        </div>
+    </div>
+    <div class="score-lobby">
+        <div class="header">
+            <button class="circle-btn" id="exitBtn">
+                <img src="assets/images/exit.svg">
+            </button>
+            <img src="assets/images/logo.svg">
+        </div>
+        <div class="timer">
+            <h2 id="timerText">Время: 30 сек</h2>
+        </div>
+        <article class="maxer-card">
+            <img class="maxer-image" src="assets/images/mtn.png">
+            <span>
+                <h2 class="maxer-name">Имя луксмаксера</h2>
+                <p class="maxer-description">Loper Ipsum Loper Ipsum Loper Ipsum</p>
+            </span>
+            <div class="card-data-container">
+                <span class="data-span">
+                    <p>132</p>
+                    <img src="assets/images/small-like.svg">
+                </span>
+                <p>Rate (?)</p>
+                <span class="data-span">
+                    <p>6.7/10</p>
+                    <img src="assets/images/small-featured.svg">
+                </span>
+            </div>
+        </article>
+        <div class="like-dis-container">
+            <button id="likeBtn">
+                <img src="assets/images/like.svg">
+            </button>
+            <button id="dislikeBtn">
+                <img src="assets/images/dislike.svg">
+            </button>
+        </div>
+        <div class="rate-btn-container">
+            <div class="rate-btn-box">
+                <button class="classic-btn rate-btn" data-rate="sub 3">
+                    Sub 3
+                </button>
+                <button class="classic-btn rate-btn" data-rate="sub 5">
+                   Sub 5 
+                </button>
+            </div>
+            <div class="rate-btn-box">
+                <button class="classic-btn rate-btn" data-rate="ltn">
+                    Ltn
+                </button>
+                <button class="classic-btn rate-btn" data-rate="mtn">
+                    Mtn
+                </button>
+            </div>
+            <div class="rate-btn-box">
+                <button class="classic-btn rate-btn" data-rate="htn">
+                    Htn
+                </button>
+                <button class="classic-btn rate-btn" data-rate="chad">
+                    Chad
+                </button>
+            </div>
+            <button class="classic-btn rate-btn" data-rate="true adam">
+                True Adam    
+            </button>
+        </div>
+    </div>
+</body>
+</html>
