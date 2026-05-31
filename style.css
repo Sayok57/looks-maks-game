@@ -145,4 +145,30 @@ h2{
     font-size: 16px;
     width: 95%;
 }
+.score-lobby{
+    @media (min-width: 600px){
+        padding: 0 20vw 0 20vw;
+    }
+}
+.maxer-image{
+    @media (min-width: 600px){
+        width: 15vw;
+        height: 15vw;
+    }
+}
+.maxer-card{
+    @media (min-width: 600px){
+       align-items: center;
+    }
+}
+.rate-btn-container{
+    @media (min-width: 600px){
+        align-items: center;
+    }
+}
+.rate-btn-box{
+    @media (min-width: 600px){
+        width: 100%;
+    }
+}
 
